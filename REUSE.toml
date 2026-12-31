@@ -1,0 +1,7 @@
+version = 1
+
+[[annotations]]
+path = ["**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "The GNOME Shell contributors, 2026-2027 birdhead76"
+SPDX-License-Identifier = "GPL-2.0-or-later"
